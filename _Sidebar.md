@@ -1,3 +1,4 @@
 - [Accueil](https://github.com/LonanAedhia/IrionaWorld/wiki)
+- [Démarrage Rapide](https://github.com/LonanAedhia/IrionaWorld/wiki/D%C3%A9marrage-Rapide)
 - [Les Personnages](https://github.com/LonanAedhia/IrionaWorld/wiki/Les-Personnages)
   - [Personnages Non Joueurs](https://github.com/LonanAedhia/IrionaWorld/wiki/Personnages-non-joueurs)
