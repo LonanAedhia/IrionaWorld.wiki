@@ -1,2 +1,3 @@
 - [Accueil](https://github.com/LonanAedhia/IrionaWorld/wiki)
 - [Les Personnages](https://github.com/LonanAedhia/IrionaWorld/wiki/Les-Personnages)
+  - [Personnages Non Joueurs](https://github.com/LonanAedhia/IrionaWorld/wiki/Personnages-non-joueurs)
